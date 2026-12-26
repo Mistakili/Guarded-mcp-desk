@@ -1,0 +1,1 @@
+{"engines":{"node":">=20"},"name":"guarded-mcp-desk","private":true,"scripts":{"dev":"npx serve public","test":"node --test"},"type":"module","version":"1.0.0"}
